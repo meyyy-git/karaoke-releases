@@ -1,0 +1,77 @@
+# Karaoke
+
+Sing any song on your stream. Search for a track, turn the original vocals down, and let the lyrics light up word by word in OBS.
+
+**[Download the latest Karaoke.exe](https://github.com/meyyy-git/karaoke-releases/releases/latest)**
+
+![Karaoke lyrics on a stream](images/overlay.png)
+
+## What it does
+
+**Find a song and sing**
+- Type a title or paste a YouTube link, then click the song. No ads in between.
+- Turn the original singer down, or all the way off, while the song plays. No waiting.
+- Raise or lower the key until it fits your voice.
+
+**Lyrics made for singing along**
+- Words light up in time with the music when word-by-word timing is available.
+- Japanese, Korean, and other songs show romanized lyrics when they can be found, so you can sing without reading the script.
+- Three dots count you in after an intro or a long break.
+
+**Looks right on your stream**
+- The lyrics have a transparent background, so they sit on top of your camera, game, or artwork.
+- Choose from eight karaoke-friendly fonts or any font on your PC.
+- Change the size, colors, outline, position, and number of lines. Your stream updates as you go.
+
+**Clean sound**
+- Loud songs are kept from crackling, even after you change the key.
+- Vocals are removed on your own PC. Your songs aren't uploaded anywhere for that.
+
+| Sound | Lyrics |
+| --- | --- |
+| ![Audio controls](images/audio.png) | ![Lyrics style controls](images/lyrics.png) |
+
+## What you need
+
+- Windows 10 or 11
+- An internet connection
+- OBS Studio, if you want to stream
+- yt-dlp, a free tool that Karaoke uses to load songs. See step 1 below.
+
+## Getting started
+
+1. Install yt-dlp: open the Start menu, type **Terminal**, open it, paste the line below, and press Enter. You only do this once.
+   ```
+   winget install yt-dlp.yt-dlp
+   ```
+2. Download `Karaoke.exe` from the [latest release](https://github.com/meyyy-git/karaoke-releases/releases/latest) and open it. There is nothing to install.
+3. Search for a song and click it.
+4. Set **Vocals** to 10–20% for the most natural sound, and adjust **Key** to suit your voice.
+
+Windows may show a SmartScreen warning the first time because the app isn't code-signed. Click **More info**, then **Run anyway**.
+
+## Add it to OBS
+
+1. Open Karaoke first, then OBS.
+2. In Karaoke, click **Copy OBS URL**.
+3. In OBS, click **+**, pick **Browser**, paste the link, and set the size to 1920 × 1080. Move it to the top of your sources.
+4. For the music, click **+**, pick **Application Audio Capture**, and choose the Karaoke window.
+5. If you also use **Desktop Audio**, mute it so the music doesn't play twice.
+
+Wear headphones while you sing, and make a short test recording before you go live.
+
+## If something isn't right
+
+- **No lyrics in OBS:** click the Browser source, then **Refresh**.
+- **Lyrics are early or late:** adjust **Lyric timing**.
+- **A song won't load:** open Terminal and run `winget upgrade yt-dlp.yt-dlp`, then restart Karaoke.
+- **No lyrics for a song:** some songs don't have timed lyrics yet. Try another version of the same song.
+
+## Good to know
+
+- Karaoke is free for personal, non-commercial use. The vocal remover it includes is licensed for non-commercial use only.
+- Songs belong to their owners. Streaming or uploading them can lead to muted videos or copyright claims, even with the vocals turned down.
+- Vocal removal isn't perfect. You may still hear a little of the original singer.
+- Karaoke is not affiliated with or endorsed by YouTube or OBS.
+
+Copyright (c) 2026 kucingbebal. Karaoke includes open-source work by others, listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
