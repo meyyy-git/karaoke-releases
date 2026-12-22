@@ -1262,6 +1262,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
+## Downloaded on first launch
+
+These tools are not part of Karaoke.exe. Karaoke downloads them from their official releases and runs them as separate programs.
+
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp): Unlicense; its Windows program includes GPLv3+ code
+- [Deno](https://github.com/denoland/deno): MIT
+
 ## Rust libraries
 
 | Library | License |

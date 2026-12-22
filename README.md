@@ -36,15 +36,11 @@ Sing any song on your stream. Search for a track, turn the original vocals down,
 - Windows 10 or 11
 - An internet connection
 - OBS Studio, if you want to stream
-- yt-dlp, a free tool that Karaoke uses to load songs. See step 1 below.
 
 ## Getting started
 
-1. Install yt-dlp: open the Start menu, type **Terminal**, open it, paste the line below, and press Enter. You only do this once.
-   ```
-   winget install yt-dlp.yt-dlp
-   ```
-2. Download `Karaoke.exe` from the [latest release](https://github.com/meyyy-git/karaoke-releases/releases/latest) and open it. There is nothing to install.
+1. Download `Karaoke.exe` from the [latest release](https://github.com/meyyy-git/karaoke-releases/releases/latest) and double-click it. There is nothing to install.
+2. The first time, wait a moment while Karaoke sets itself up. It downloads about 70 MB, only once.
 3. Search for a song and click it.
 4. Set **Vocals** to 10–20% for the most natural sound, and adjust **Key** to suit your voice.
 
@@ -64,7 +60,9 @@ Wear headphones while you sing, and make a short test recording before you go li
 
 - **No lyrics in OBS:** click the Browser source, then **Refresh**.
 - **Lyrics are early or late:** adjust **Lyric timing**.
-- **A song won't load:** open Terminal and run `winget upgrade yt-dlp.yt-dlp`, then restart Karaoke.
+- **Setup doesn't finish:** check your internet connection, then open Karaoke again. If your antivirus blocks it, allow Karaoke and try once more.
+- **A song won't load:** try it again, or pick another version of the same song. Karaoke updates its song loader on its own.
+- **Karaoke doesn't open on Windows 10:** install [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/), then try again.
 - **No lyrics for a song:** some songs don't have timed lyrics yet. Try another version of the same song.
 
 ## Good to know
