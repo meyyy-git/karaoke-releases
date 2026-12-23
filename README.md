@@ -24,6 +24,7 @@ Sing any song on your stream. Search for a track, turn the original vocals down,
 - Change the size, colors, outline, position, and number of lines. Your stream updates as you go.
 
 **Clean sound**
+- Every song plays at a similar loudness, so you don't have to adjust the volume between songs.
 - Loud songs are kept from crackling, even after you change the key.
 - Vocals are removed on your own PC. Your songs aren't uploaded anywhere for that.
 
