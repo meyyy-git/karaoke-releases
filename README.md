@@ -36,14 +36,16 @@ Sing any song on your stream. Search for a track, turn the original vocals down,
 
 - Windows 10 or 11
 - An internet connection
+- An access code. Karaoke is shared with a small group for now, and each person gets their own code. Ask the person who told you about Karaoke.
 - OBS Studio, if you want to stream
 
 ## Getting started
 
 1. Download `Karaoke.exe` from the [latest release](https://github.com/meyyy-git/karaoke-releases/releases/latest) and double-click it. There is nothing to install.
 2. The first time, wait a moment while Karaoke sets itself up. It downloads about 70 MB, only once.
-3. Search for a song and click it.
-4. Set **Vocals** to 10–20% for the most natural sound, and adjust **Key** to suit your voice.
+3. Paste your access code and click **Unlock**. Karaoke remembers it on this PC.
+4. Search for a song and click it.
+5. Set **Vocals** to 10–20% for the most natural sound, and adjust **Key** to suit your voice.
 
 Windows may show a SmartScreen warning the first time because the app isn't code-signed. Click **More info**, then **Run anyway**.
 
@@ -59,6 +61,8 @@ Wear headphones while you sing, and make a short test recording before you go li
 
 ## If something isn't right
 
+- **Your code is active on another PC:** each code works on one PC at a time. Click **Unlock** to move it back to this one. A code can move twice in 30 days.
+- **Karaoke can't check your code:** check your internet connection, and make sure your PC's date and time are right.
 - **No lyrics in OBS:** click the Browser source, then **Refresh**.
 - **No music in OBS:** update to Karaoke 1.1.1 or newer. Earlier versions could be silent in **Application Audio Capture**.
 - **Lyrics are early or late:** adjust **Lyric timing**.
@@ -70,6 +74,7 @@ Wear headphones while you sing, and make a short test recording before you go li
 ## Good to know
 
 - Karaoke is free for personal, non-commercial use. The vocal remover it includes is licensed for non-commercial use only.
+- To check your access, Karaoke sends your code and an anonymous ID for your PC. It doesn't send your name, your songs, or anything you sing.
 - Songs belong to their owners. Streaming or uploading them can lead to muted videos or copyright claims, even with the vocals turned down.
 - Vocal removal isn't perfect. You may still hear a little of the original singer.
 - Karaoke is not affiliated with or endorsed by YouTube or OBS.
