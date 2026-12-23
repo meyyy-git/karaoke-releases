@@ -20,6 +20,7 @@ Sing any song on your stream. Search for a track, turn the original vocals down,
 
 **Looks right on your stream**
 - The lyrics have a transparent background, so they sit on top of your camera, game, or artwork.
+- Turn on a background box to keep the lyrics readable over a busy scene. Long lines wrap to stay inside it.
 - Choose from eight karaoke-friendly fonts or any font on your PC.
 - Change the size, colors, outline, position, and number of lines. Your stream updates as you go.
 
@@ -61,6 +62,7 @@ Wear headphones while you sing, and make a short test recording before you go li
 
 ## If something isn't right
 
+- **Lyrics are hard to read on your scene:** open the **Lyrics** tab and turn on **Background box**. If the box gets too tall, make the font smaller or the box wider.
 - **Your code is active on another PC:** each code works on one PC at a time. Click **Unlock** to move it back to this one. A code can move twice in 30 days.
 - **Karaoke can't check your code:** check your internet connection, and make sure your PC's date and time are right.
 - **No lyrics in OBS:** click the Browser source, then **Refresh**.
