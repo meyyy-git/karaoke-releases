@@ -59,6 +59,7 @@ Wear headphones while you sing, and make a short test recording before you go li
 ## If something isn't right
 
 - **No lyrics in OBS:** click the Browser source, then **Refresh**.
+- **No music in OBS:** update to Karaoke 1.1.1 or newer. Earlier versions could be silent in **Application Audio Capture**.
 - **Lyrics are early or late:** adjust **Lyric timing**.
 - **Setup doesn't finish:** check your internet connection, then open Karaoke again. If your antivirus blocks it, allow Karaoke and try once more.
 - **A song won't load:** try it again, or pick another version of the same song. Karaoke updates its song loader on its own.
