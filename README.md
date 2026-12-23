@@ -2,7 +2,7 @@
 
 Sing any song on your stream. Search for a track, turn the original vocals down, and let the lyrics light up word by word in OBS.
 
-**[Download the latest Karaoke.exe](https://github.com/meyyy-git/karaoke-releases/releases/latest)**
+**[Download the latest Karaoke.exe](https://karaoke.kucingbebal.id)**
 
 ![Karaoke lyrics on a stream](images/overlay.png)
 
@@ -41,7 +41,7 @@ Sing any song on your stream. Search for a track, turn the original vocals down,
 
 ## Getting started
 
-1. Download `Karaoke.exe` from the [latest release](https://github.com/meyyy-git/karaoke-releases/releases/latest) and double-click it. There is nothing to install.
+1. [Download `Karaoke.exe`](https://karaoke.kucingbebal.id) and double-click it. There is nothing to install.
 2. The first time, wait a moment while Karaoke sets itself up. It downloads about 70 MB, only once.
 3. Paste your access code and click **Unlock**. Karaoke remembers it on this PC.
 4. Search for a song and click it.
