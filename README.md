@@ -48,6 +48,8 @@ Sing any song on your stream. Search for a track, turn the original vocals down,
 4. Search for a song and click it.
 5. Set **Vocals** to 10–20% for the most natural sound, and adjust **Key** to suit your voice.
 
+Need a reminder later? Click **How to use** in the bottom-left corner of Karaoke.
+
 Windows may show a SmartScreen warning the first time because the app isn't code-signed. Click **More info**, then **Run anyway**.
 
 ## Add it to OBS
@@ -62,12 +64,14 @@ Wear headphones while you sing, and make a short test recording before you go li
 
 ## If something isn't right
 
+- **YouTube limits searches or playback:** turn off your VPN or try another network, such as a phone hotspot, then try again. For searches, you can also click **Open YouTube Music**, copy a song link, and paste it into Karaoke.
+- **A long block of code appears when you search:** YouTube is limiting searches. Update to Karaoke 1.4.1 or newer for a clearer message, and follow the steps above.
 - **Lyrics are hard to read on your scene:** open the **Lyrics** tab and turn on **Background box**. If the box gets too tall, make the font smaller or the box wider.
 - **Your code is active on another PC:** each code works on one PC at a time. Click **Unlock** to move it back to this one. A code can move twice in 30 days.
 - **Karaoke can't check your code:** check your internet connection, and make sure your PC's date and time are right.
 - **No lyrics in OBS:** click the Browser source, then **Refresh**.
 - **No music in OBS:** update to Karaoke 1.1.1 or newer. Earlier versions could be silent in **Application Audio Capture**.
-- **Lyrics are early or late:** adjust **Lyric timing**.
+- **Lyrics are early or late:** type the number of seconds in **Lyric timing**. For example, −0.5 shows them half a second earlier and +0.5 half a second later.
 - **Setup doesn't finish:** check your internet connection, then open Karaoke again. If your antivirus blocks it, allow Karaoke and try once more.
 - **A song won't load:** try it again, or pick another version of the same song. Karaoke updates its song loader on its own.
 - **Karaoke doesn't open on Windows 10:** install [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/), then try again.
